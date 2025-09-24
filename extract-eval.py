@@ -17,9 +17,7 @@ except ImportError:
 
 
 def find_last_integer(s):
-    # 匹配字符串中最后一个整数（可能包含前导负号）
     matches = re.findall(r'-?\d+', s)
-    # pdb.set_trace()
     return matches[-1] if matches else None
 
 
@@ -42,7 +40,6 @@ def last_boxed_only_string(string):
                 break
         i += 1
 
-    # 如果没有找到右括号，就使用字符串的末尾
     if right_brace_idx is None:
         right_brace_idx = len(string)
 
@@ -57,7 +54,6 @@ def remove_boxed(s_in_box):
         assert s_in_box[-1] == "}"
         return s_in_box[len(left):-1]
     except:
-        # 如果无法匹配，返回从 \boxed{ 之后的所有内容
         try:
             if s_in_box.startswith(left):
                 return s_in_box[len(left):]
@@ -76,7 +72,6 @@ def extract_boxed_answer(solution):
 
 
 def load_jsonl(path):
-    # return json dataset
     with jsonlines.open(path, "r") as reader:
         dataset = [obj for obj in reader]
     return dataset
@@ -121,10 +116,8 @@ if __name__ == "__main__":
         "Qwen3-14B": "Qwen3-14B",
     }
 
-    # for model in ["Mistral", "Llama-4", "Qwen3-8B", "Qwen3-30B-A3B", "QwQ", "Qwen2.5", "gpt-4o", "gpt-4.1", "v3-0324", "r1-250528", "claude", "gemini"]:
     for model in model_paths.keys():
         for task_type in ["max_float", "min_float", "counting", "max_int", "min_int", "indexing"]:
-        # for task_type in ["counting"]:
             print(f"\n{model} {task_type}")
             file_dir = os.path.join(args.input_dir, task_type)
             files = [f for f in os.listdir(file_dir) if os.path.isfile(os.path.join(file_dir, f))]
@@ -207,7 +200,7 @@ if __name__ == "__main__":
                         if not file_exists:
                             writer.writeheader()
                         writer.writerow(row)
-                # pdb.set_trace()
+
                 for i, size in enumerate(sizes):
                     for idx in range(50 * i, 50 * (i + 1)):
                         item = dataset[idx]
@@ -254,7 +247,7 @@ if __name__ == "__main__":
                             else:
                                 a_len_dict[size].append(-1)
                                 modified = True
-                    # pdb.set_trace()
+
                     print(f"""{size} | eff: {sum(eff_dict[size])/len(eff_dict[size]):.2f} | acc: {sum(acc_dict[size])/len(acc_dict[size]):.2f} | prompt_len: {sum(q_len_dict[size])/len(q_len_dict[size]):.2f} | response_len: {sum(a_len_dict[size])/len(a_len_dict[size]):.2f}""")
                     # Write size-level CSV row
                     write_csv_row(model, task_type, size, eff_dict[size], acc_dict[size], q_len_dict[size], a_len_dict[size])
@@ -274,9 +267,7 @@ if __name__ == "__main__":
                         writer.write_all(dataset)
 
         for task_type in ["number_list", "stock", "weather", "mixed_number_string"]:
-        # for task_type in []:
             print(f"\n{model} {task_type}")
-            # file_dir = os.path.join(args.input_dir, task_type + "_list_of_dict")
             file_dir = os.path.join(args.input_dir, task_type)
             files = [f for f in os.listdir(file_dir) if os.path.isfile(os.path.join(file_dir, f))]
             files = [f for f in files if '_eg' not in f]
@@ -310,7 +301,6 @@ if __name__ == "__main__":
                 eff_dict = {"all": []}
                 q_len_dict = {"all": []}
                 a_len_dict = {"all": []}
-                # Resolve params from filename once
                 file_stem = file_.split('.json')[0]
                 try:
                     args_cfg = name2args(task_type, file_stem)
