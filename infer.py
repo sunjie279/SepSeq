@@ -1,5 +1,3 @@
-# 此版本添加了计算 input token 的计算
-
 import os
 import sys
 import pdb
@@ -172,10 +170,8 @@ def query_gemini(model, messages, max_gen=10000, n=1, temperature=0.6, port=8800
                     )
                     full_content = ""
                     for chunk in response:
-                        # 检查是否有新内容
                         if chunk.choices and chunk.choices[0].delta and chunk.choices[0].delta.content:
                             content_chunk = chunk.choices[0].delta.content
-                            # print(content_chunk, end='', flush=True)  # 实时输出内容到控制台
                             full_content += content_chunk
                     rtn.append(full_content)
                     tokenizer = tokenization.get_tokenizer_for_model("gemini-1.5-flash-001")
