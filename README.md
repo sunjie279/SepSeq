@@ -1,6 +1,7 @@
 # SepSeq
 
-This repository contains the anonymous code for the ICLR 2026 submission "Attention Localization Through Separator Tokens: Unlocking Long Numerical Sequence Processing in LLMs". The `/dataset` directory contains sample data.
+This repository contains the anonymous code for the ARR 2026 submission "SepSeq: A Training-Free Framework for Long Numerical Sequence
+Processing in LLMs". The `/dataset` directory contains sample data.
 
 ## Installation & Dependencies
 It is recommended to use Python 3.9+ and a virtual environment.
