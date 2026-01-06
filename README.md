@@ -1,4 +1,4 @@
-# SepNS
+# SepSeq
 
 This repository contains the anonymous code for the ICLR 2026 submission "Attention Localization Through Separator Tokens: Unlocking Long Numerical Sequence Processing in LLMs". The `/dataset` directory contains sample data.
 
