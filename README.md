@@ -1,6 +1,6 @@
 # SepSeq
 
-This repository contains the anonymous code for the ARR 2026 submission "SepSeq: A Training-Free Framework for Long Numerical Sequence
+This repository contains the code for the ACL 2026 accepted paper "SepSeq: A Training-Free Framework for Long Numerical Sequence
 Processing in LLMs". The `/dataset` directory contains sample data.
 
 ## Installation & Dependencies
