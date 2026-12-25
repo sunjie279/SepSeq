@@ -1,0 +1,10 @@
+[09:25:58] Helper ready: Qwen3-14B-gpu5 (8018)
+[10:17:25] START helper Qwen3-14B SepSeq_k16 max_float
+2026-12-25 18:17:26,454 - __main__ - INFO - Loaded 200 items from <WORK_DIR>/self_check/SepSeq_ACL2026/_evidence_repro/03_eval_logs/raw_outputs/max_float/modelQwen3-14B_n_ans1_sep_interval16_add_rowFalse_add_sep_promptFalse_bsl_promptFalse_bsl_oneshotFalse.jsonl
+2026-12-25 18:17:26,490 - __main__ - INFO - Output <WORK_DIR>/self_check/SepSeq_ACL2026/_evidence_repro/03_eval_logs/raw_outputs/max_float/modelQwen3-14B_n_ans1_sep_interval16_add_rowFalse_add_sep_promptFalse_bsl_promptFalse_bsl_oneshotFalse.jsonl already complete. Exiting.
+[10:17:26] DONE  helper Qwen3-14B SepSeq_k16 max_float
+[10:17:26] START helper Qwen3-14B SepSeq_k16 min_float
+2026-12-25 18:17:27,093 - __main__ - INFO - Loaded 200 items from <WORK_DIR>/self_check/SepSeq_ACL2026/_evidence_repro/03_eval_logs/raw_outputs/min_float/modelQwen3-14B_n_ans1_sep_interval16_add_rowFalse_add_sep_promptFalse_bsl_promptFalse_bsl_oneshotFalse.jsonl
+2026-12-25 18:17:27,116 - __main__ - INFO - Output <WORK_DIR>/self_check/SepSeq_ACL2026/_evidence_repro/03_eval_logs/raw_outputs/min_float/modelQwen3-14B_n_ans1_sep_interval16_add_rowFalse_add_sep_promptFalse_bsl_promptFalse_bsl_oneshotFalse.jsonl already complete. Exiting.
+[10:17:27] DONE  helper Qwen3-14B SepSeq_k16 min_float
+HELPER_GPU5_DONE

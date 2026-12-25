@@ -1,0 +1,110 @@
+Qwen3-0.6B       | Vanilla      | counting             | AR: 100.00% | Acc:  17.50% | P_len:   405.9 | R_len:  7409.6
+Qwen3-0.6B       | SepSeq_k16   | counting             | AR: 100.00% | Acc:  18.00% | P_len:   405.9 | R_len:  4846.6
+Qwen3-1.7B       | Vanilla      | counting             | AR: 100.00% | Acc:  20.00% | P_len:   405.9 | R_len:  7787.3
+Qwen3-1.7B       | SepSeq_k16   | counting             | AR: 100.00% | Acc:  36.50% | P_len:   405.9 | R_len:  5088.5
+Qwen3-14B        | Vanilla      | counting             | AR: 100.00% | Acc:  33.50% | P_len:   405.9 | R_len:  7326.4
+Qwen3-14B        | SepSeq_k16   | counting             | AR: 100.00% | Acc:  81.00% | P_len:   405.9 | R_len:  4919.6
+Qwen3-4B         | Vanilla      | counting             | AR: 100.00% | Acc:  31.50% | P_len:   405.9 | R_len:  7466.5
+Qwen3-4B         | SepSeq_k16   | counting             | AR: 100.00% | Acc:  64.00% | P_len:   405.9 | R_len:  5205.9
+Qwen3-8B         | Vanilla      | counting             | AR: 100.00% | Acc:  33.00% | P_len:   405.9 | R_len:  7509.4
+Qwen3-8B         | ICL          | counting             | AR: 100.00% | Acc:  24.00% | P_len:   638.9 | R_len:  7972.6
+Qwen3-8B         | CoT          | counting             | AR: 100.00% | Acc:  28.50% | P_len:   445.9 | R_len:  7688.0
+Qwen3-8B         | SepSeq_k16   | counting             | AR: 100.00% | Acc:  76.50% | P_len:   405.9 | R_len:  5473.9
+Qwen3-0.6B       | Vanilla      | indexing             | AR: 100.00% | Acc:  14.50% | P_len:   421.8 | R_len:  7140.2
+Qwen3-0.6B       | SepSeq_k16   | indexing             | AR: 100.00% | Acc:  16.00% | P_len:   421.8 | R_len:  3623.1
+Qwen3-1.7B       | Vanilla      | indexing             | AR: 100.00% | Acc:  18.00% | P_len:   421.8 | R_len:  7702.4
+Qwen3-1.7B       | SepSeq_k16   | indexing             | AR: 100.00% | Acc:  17.50% | P_len:   421.8 | R_len:  5105.6
+Qwen3-14B        | Vanilla      | indexing             | AR: 100.00% | Acc:  31.00% | P_len:   421.8 | R_len:  7224.9
+Qwen3-14B        | SepSeq_k16   | indexing             | AR: 100.00% | Acc:  84.00% | P_len:   421.8 | R_len:  4847.3
+Qwen3-4B         | Vanilla      | indexing             | AR: 100.00% | Acc:  28.50% | P_len:   421.8 | R_len:  7393.3
+Qwen3-4B         | SepSeq_k16   | indexing             | AR: 100.00% | Acc:  74.00% | P_len:   421.8 | R_len:  5408.4
+Qwen3-8B         | Vanilla      | indexing             | AR: 100.00% | Acc:  29.50% | P_len:   421.8 | R_len:  7759.0
+Qwen3-8B         | ICL          | indexing             | AR: 100.00% | Acc:   9.50% | P_len:   669.8 | R_len:  8145.4
+Qwen3-8B         | CoT          | indexing             | AR: 100.00% | Acc:  24.50% | P_len:   461.8 | R_len:  7905.1
+Qwen3-8B         | SepSeq_k16   | indexing             | AR: 100.00% | Acc:  82.00% | P_len:   421.8 | R_len:  5699.7
+Qwen3-0.6B       | Vanilla      | max_float            | AR: 100.00% | Acc:  29.50% | P_len:  1267.8 | R_len:  6685.9
+Qwen3-0.6B       | SepSeq_k16   | max_float            | AR: 100.00% | Acc:  25.50% | P_len:  1272.9 | R_len:  6356.7
+Qwen3-1.7B       | Vanilla      | max_float            | AR: 100.00% | Acc:  50.00% | P_len:  1267.8 | R_len:  6965.6
+Qwen3-1.7B       | SepSeq_k16   | max_float            | AR: 100.00% | Acc:  41.50% | P_len:  1272.9 | R_len:  6478.6
+Qwen3-14B        | Vanilla      | max_float            | AR: 100.00% | Acc:  75.50% | P_len:  1267.8 | R_len:  5788.6
+Qwen3-14B        | SepSeq_k16   | max_float            | AR: 100.00% | Acc:  85.00% | P_len:  1272.9 | R_len:  5722.9
+Qwen3-4B         | Vanilla      | max_float            | AR: 100.00% | Acc:  66.00% | P_len:  1267.8 | R_len:  6647.1
+Qwen3-4B         | SepSeq_k16   | max_float            | AR: 100.00% | Acc:  73.00% | P_len:  1272.9 | R_len:  6501.4
+Qwen3-8B         | Vanilla      | max_float            | AR: 100.00% | Acc:  61.50% | P_len:  1267.8 | R_len:  7233.9
+Qwen3-8B         | ICL          | max_float            | AR: 100.00% | Acc:  62.00% | P_len:  1558.8 | R_len:  7596.9
+Qwen3-8B         | CoT          | max_float            | AR: 100.00% | Acc:  41.50% | P_len:  1307.8 | R_len:  8170.4
+Qwen3-8B         | SepSeq_k16   | max_float            | AR: 100.00% | Acc:  70.00% | P_len:  1272.9 | R_len:  6980.6
+Qwen3-0.6B       | Vanilla      | max_int              | AR: 100.00% | Acc:  30.50% | P_len:   424.9 | R_len:  6325.3
+Qwen3-0.6B       | SepSeq_k16   | max_int              | AR: 100.00% | Acc:  29.50% | P_len:   424.9 | R_len:  3784.2
+Qwen3-1.7B       | Vanilla      | max_int              | AR: 100.00% | Acc:  52.00% | P_len:   424.9 | R_len:  6010.3
+Qwen3-1.7B       | SepSeq_k16   | max_int              | AR: 100.00% | Acc:  43.50% | P_len:   424.9 | R_len:  4283.3
+Qwen3-14B        | Vanilla      | max_int              | AR: 100.00% | Acc:  83.50% | P_len:   424.9 | R_len:  4336.8
+Qwen3-14B        | SepSeq_k16   | max_int              | AR: 100.00% | Acc:  97.50% | P_len:   424.9 | R_len:  3200.0
+Qwen3-4B         | Vanilla      | max_int              | AR: 100.00% | Acc:  76.50% | P_len:   424.9 | R_len:  5128.6
+Qwen3-4B         | SepSeq_k16   | max_int              | AR: 100.00% | Acc:  85.00% | P_len:   424.9 | R_len:  4554.9
+Qwen3-8B         | Vanilla      | max_int              | AR: 100.00% | Acc:  75.00% | P_len:   424.9 | R_len:  5303.5
+Qwen3-8B         | ICL          | max_int              | AR: 100.00% | Acc:  58.50% | P_len:   715.9 | R_len:  6454.4
+Qwen3-8B         | CoT          | max_int              | AR: 100.00% | Acc:  61.00% | P_len:   464.9 | R_len:  6915.3
+Qwen3-8B         | SepSeq_k16   | max_int              | AR: 100.00% | Acc:  93.50% | P_len:   424.9 | R_len:  4656.9
+Qwen3-0.6B       | Vanilla      | min_float            | AR: 100.00% | Acc:  21.00% | P_len:  1247.3 | R_len:  7368.2
+Qwen3-0.6B       | SepSeq_k16   | min_float            | AR: 100.00% | Acc:  21.50% | P_len:  1251.9 | R_len:  6756.6
+Qwen3-1.7B       | Vanilla      | min_float            | AR: 100.00% | Acc:  43.50% | P_len:  1247.3 | R_len:  7435.5
+Qwen3-1.7B       | SepSeq_k16   | min_float            | AR: 100.00% | Acc:  40.00% | P_len:  1251.9 | R_len:  7011.1
+Qwen3-14B        | Vanilla      | min_float            | AR: 100.00% | Acc:  71.50% | P_len:  1247.3 | R_len:  6233.3
+Qwen3-14B        | SepSeq_k16   | min_float            | AR: 100.00% | Acc:  89.50% | P_len:  1251.9 | R_len:  5628.0
+Qwen3-4B         | Vanilla      | min_float            | AR: 100.00% | Acc:  59.00% | P_len:  1247.3 | R_len:  7226.6
+Qwen3-4B         | SepSeq_k16   | min_float            | AR: 100.00% | Acc:  71.50% | P_len:  1251.9 | R_len:  7136.8
+Qwen3-8B         | Vanilla      | min_float            | AR: 100.00% | Acc:  58.50% | P_len:  1247.3 | R_len:  7313.6
+Qwen3-8B         | ICL          | min_float            | AR: 100.00% | Acc:  60.00% | P_len:  1544.3 | R_len:  7860.9
+Qwen3-8B         | CoT          | min_float            | AR: 100.00% | Acc:  46.00% | P_len:  1287.3 | R_len:  8156.5
+Qwen3-8B         | SepSeq_k16   | min_float            | AR: 100.00% | Acc:  65.00% | P_len:  1251.9 | R_len:  6974.6
+Qwen3-0.6B       | Vanilla      | min_int              | AR: 100.00% | Acc:  25.00% | P_len:   423.3 | R_len:  6577.9
+Qwen3-0.6B       | SepSeq_k16   | min_int              | AR: 100.00% | Acc:  23.50% | P_len:   423.3 | R_len:  4183.6
+Qwen3-1.7B       | Vanilla      | min_int              | AR: 100.00% | Acc:  43.50% | P_len:   423.3 | R_len:  6335.6
+Qwen3-1.7B       | SepSeq_k16   | min_int              | AR: 100.00% | Acc:  43.50% | P_len:   423.3 | R_len:  4812.0
+Qwen3-14B        | Vanilla      | min_int              | AR: 100.00% | Acc:  76.00% | P_len:   423.3 | R_len:  4459.7
+Qwen3-14B        | SepSeq_k16   | min_int              | AR: 100.00% | Acc:  98.50% | P_len:   423.3 | R_len:  3144.3
+Qwen3-4B         | Vanilla      | min_int              | AR: 100.00% | Acc:  67.00% | P_len:   423.3 | R_len:  5229.5
+Qwen3-4B         | SepSeq_k16   | min_int              | AR: 100.00% | Acc:  91.00% | P_len:   423.3 | R_len:  3945.8
+Qwen3-8B         | Vanilla      | min_int              | AR: 100.00% | Acc:  68.50% | P_len:   423.3 | R_len:  5324.6
+Qwen3-8B         | ICL          | min_int              | AR: 100.00% | Acc:  53.00% | P_len:   720.3 | R_len:  6802.6
+Qwen3-8B         | CoT          | min_int              | AR: 100.00% | Acc:  51.00% | P_len:   463.3 | R_len:  6988.5
+Qwen3-8B         | SepSeq_k16   | min_int              | AR: 100.00% | Acc:  97.00% | P_len:   423.3 | R_len:  4210.7
+Qwen3-0.6B       | Vanilla      | mixed_number_string  | AR:  93.50% | Acc:   3.00% | P_len:   149.7 | R_len:  2643.5
+Qwen3-0.6B       | SepSeq_k16   | mixed_number_string  | AR: 100.00% | Acc:   5.00% | P_len:   152.6 | R_len:   804.7
+Qwen3-1.7B       | Vanilla      | mixed_number_string  | AR:  90.50% | Acc:   7.50% | P_len:   149.7 | R_len:  5496.7
+Qwen3-1.7B       | SepSeq_k16   | mixed_number_string  | AR: 100.00% | Acc:   2.50% | P_len:   152.6 | R_len:  2942.2
+Qwen3-14B        | Vanilla      | mixed_number_string  | AR: 100.00% | Acc:  97.00% | P_len:   149.7 | R_len:  1829.3
+Qwen3-14B        | SepSeq_k16   | mixed_number_string  | AR: 100.00% | Acc:  98.00% | P_len:   152.6 | R_len:  1629.5
+Qwen3-4B         | Vanilla      | mixed_number_string  | AR:  99.00% | Acc:  76.50% | P_len:   149.7 | R_len:  3227.1
+Qwen3-4B         | SepSeq_k16   | mixed_number_string  | AR: 100.00% | Acc:  87.00% | P_len:   152.6 | R_len:  2410.7
+Qwen3-8B         | Vanilla      | mixed_number_string  | AR: 100.00% | Acc:  90.50% | P_len:   149.7 | R_len:  2523.9
+Qwen3-8B         | ICL          | mixed_number_string  | AR:  98.50% | Acc:  86.00% | P_len:   412.7 | R_len:  3919.7
+Qwen3-8B         | CoT          | mixed_number_string  | AR: 100.00% | Acc:  90.50% | P_len:   190.7 | R_len:  2906.9
+Qwen3-8B         | SepSeq_k16   | mixed_number_string  | AR: 100.00% | Acc:  90.00% | P_len:   152.6 | R_len:  2595.5
+Qwen3-0.6B       | Vanilla      | number_list          | AR:  21.00% | Acc:   6.00% | P_len:  5059.1 | R_len:  9096.0
+Qwen3-0.6B       | SepSeq_k16   | number_list          | AR:  41.50% | Acc:  11.00% | P_len:  5082.4 | R_len:  8107.1
+Qwen3-1.7B       | Vanilla      | number_list          | AR:  19.50% | Acc:  15.00% | P_len:  5059.1 | R_len:  8975.6
+Qwen3-1.7B       | SepSeq_k16   | number_list          | AR:  23.50% | Acc:  14.00% | P_len:  5082.4 | R_len:  9046.4
+Qwen3-14B        | Vanilla      | number_list          | AR:  59.00% | Acc:  39.50% | P_len:  5059.1 | R_len:  6950.8
+Qwen3-14B        | SepSeq_k16   | number_list          | AR:  74.00% | Acc:  49.50% | P_len:  5082.4 | R_len:  5731.8
+Qwen3-4B         | Vanilla      | number_list          | AR:  36.00% | Acc:  18.50% | P_len:  5059.1 | R_len:  8477.5
+Qwen3-4B         | SepSeq_k16   | number_list          | AR:  42.50% | Acc:  19.00% | P_len:  5082.4 | R_len:  8242.0
+Qwen3-8B         | Vanilla      | number_list          | AR:  25.50% | Acc:  16.50% | P_len:  5059.1 | R_len:  8817.6
+Qwen3-8B         | ICL          | number_list          | AR:  34.00% | Acc:  29.00% | P_len:  5795.1 | R_len:  8500.5
+Qwen3-8B         | CoT          | number_list          | AR:  31.00% | Acc:  15.50% | P_len:  5100.1 | R_len:  8544.1
+Qwen3-8B         | SepSeq_k16   | number_list          | AR:  32.00% | Acc:  21.50% | P_len:  5082.4 | R_len:  8736.1
+
+=== AGGREGATED SUMMARY ACROSS 8 TASKS ===
+Qwen3-0.6B       | SepSeq_k16   | tasks= 8 | AR= 92.69% | Acc= 18.75% | P_len= 1179.5 | R_len= 4807.8
+Qwen3-0.6B       | Vanilla      | tasks= 8 | AR= 89.31% | Acc= 18.38% | P_len= 1175.0 | R_len= 6655.8
+Qwen3-1.7B       | SepSeq_k16   | tasks= 8 | AR= 90.44% | Acc= 29.88% | P_len= 1179.5 | R_len= 5596.0
+Qwen3-1.7B       | Vanilla      | tasks= 8 | AR= 88.75% | Acc= 31.19% | P_len= 1175.0 | R_len= 7088.6
+Qwen3-14B        | SepSeq_k16   | tasks= 8 | AR= 96.75% | Acc= 85.38% | P_len= 1179.5 | R_len= 4352.9
+Qwen3-14B        | Vanilla      | tasks= 8 | AR= 94.88% | Acc= 63.44% | P_len= 1175.0 | R_len= 5518.7
+Qwen3-4B         | SepSeq_k16   | tasks= 8 | AR= 92.81% | Acc= 70.56% | P_len= 1179.5 | R_len= 5425.7
+Qwen3-4B         | Vanilla      | tasks= 8 | AR= 91.88% | Acc= 52.94% | P_len= 1175.0 | R_len= 6349.5
+Qwen3-8B         | CoT          | tasks= 8 | AR= 91.38% | Acc= 44.81% | P_len= 1215.2 | R_len= 7159.4
+Qwen3-8B         | ICL          | tasks= 8 | AR= 91.56% | Acc= 47.75% | P_len= 1507.0 | R_len= 7156.6
+Qwen3-8B         | SepSeq_k16   | tasks= 8 | AR= 91.50% | Acc= 74.44% | P_len= 1179.5 | R_len= 5666.0
+Qwen3-8B         | Vanilla      | tasks= 8 | AR= 90.69% | Acc= 54.12% | P_len= 1175.0 | R_len= 6473.2

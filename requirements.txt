@@ -4,7 +4,3 @@ tqdm>=4.66.0
 jsonlines>=3.1.0
 transformers>=4.41.0
 torch>=2.1.0
-# Optional, used when counting GPT tokens
-tiktoken>=0.7.0
-# Optional, used for Gemini/Vertex tokenization utilities
-google-cloud-aiplatform>=1.64.0

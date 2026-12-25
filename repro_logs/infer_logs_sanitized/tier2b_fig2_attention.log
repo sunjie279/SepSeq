@@ -1,0 +1,14 @@
+{
+  "model": "Qwen3-8B",
+  "num_trials": 10,
+  "seed": 42,
+  "n_layers": 36,
+  "n_heads": 32,
+  "mean_sep_attn_vanilla": 0.013648153624009588,
+  "mean_sep_attn_sepseq": 0.03729880690945629,
+  "mean_cross_seg_attn_vanilla": 0.013707752155177161,
+  "mean_cross_seg_attn_sepseq": 0.01126194123947453,
+  "layer_pct_sep_higher": 100.0,
+  "head_pct_sep_higher": 100.0,
+  "layer_pct_cross_lower": 94.44444444444444
+}

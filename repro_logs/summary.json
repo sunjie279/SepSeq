@@ -1,0 +1,110 @@
+[
+  {
+    "model": "Qwen3-0.6B",
+    "method": "SepSeq_k16",
+    "n_tasks": 8,
+    "avg_answer_rate": 92.69,
+    "avg_accuracy": 18.75,
+    "avg_prompt_len": 1179.5,
+    "avg_response_len": 4807.8
+  },
+  {
+    "model": "Qwen3-0.6B",
+    "method": "Vanilla",
+    "n_tasks": 8,
+    "avg_answer_rate": 89.31,
+    "avg_accuracy": 18.38,
+    "avg_prompt_len": 1175.0,
+    "avg_response_len": 6655.8
+  },
+  {
+    "model": "Qwen3-1.7B",
+    "method": "SepSeq_k16",
+    "n_tasks": 8,
+    "avg_answer_rate": 90.44,
+    "avg_accuracy": 29.88,
+    "avg_prompt_len": 1179.5,
+    "avg_response_len": 5596.0
+  },
+  {
+    "model": "Qwen3-1.7B",
+    "method": "Vanilla",
+    "n_tasks": 8,
+    "avg_answer_rate": 88.75,
+    "avg_accuracy": 31.19,
+    "avg_prompt_len": 1175.0,
+    "avg_response_len": 7088.6
+  },
+  {
+    "model": "Qwen3-14B",
+    "method": "SepSeq_k16",
+    "n_tasks": 8,
+    "avg_answer_rate": 96.75,
+    "avg_accuracy": 85.38,
+    "avg_prompt_len": 1179.5,
+    "avg_response_len": 4352.9
+  },
+  {
+    "model": "Qwen3-14B",
+    "method": "Vanilla",
+    "n_tasks": 8,
+    "avg_answer_rate": 94.88,
+    "avg_accuracy": 63.44,
+    "avg_prompt_len": 1175.0,
+    "avg_response_len": 5518.7
+  },
+  {
+    "model": "Qwen3-4B",
+    "method": "SepSeq_k16",
+    "n_tasks": 8,
+    "avg_answer_rate": 92.81,
+    "avg_accuracy": 70.56,
+    "avg_prompt_len": 1179.5,
+    "avg_response_len": 5425.7
+  },
+  {
+    "model": "Qwen3-4B",
+    "method": "Vanilla",
+    "n_tasks": 8,
+    "avg_answer_rate": 91.88,
+    "avg_accuracy": 52.94,
+    "avg_prompt_len": 1175.0,
+    "avg_response_len": 6349.5
+  },
+  {
+    "model": "Qwen3-8B",
+    "method": "CoT",
+    "n_tasks": 8,
+    "avg_answer_rate": 91.38,
+    "avg_accuracy": 44.81,
+    "avg_prompt_len": 1215.2,
+    "avg_response_len": 7159.4
+  },
+  {
+    "model": "Qwen3-8B",
+    "method": "ICL",
+    "n_tasks": 8,
+    "avg_answer_rate": 91.56,
+    "avg_accuracy": 47.75,
+    "avg_prompt_len": 1507.0,
+    "avg_response_len": 7156.6
+  },
+  {
+    "model": "Qwen3-8B",
+    "method": "SepSeq_k16",
+    "n_tasks": 8,
+    "avg_answer_rate": 91.5,
+    "avg_accuracy": 74.44,
+    "avg_prompt_len": 1179.5,
+    "avg_response_len": 5666.0
+  },
+  {
+    "model": "Qwen3-8B",
+    "method": "Vanilla",
+    "n_tasks": 8,
+    "avg_answer_rate": 90.69,
+    "avg_accuracy": 54.12,
+    "avg_prompt_len": 1175.0,
+    "avg_response_len": 6473.2
+  }
+]
