@@ -57,7 +57,7 @@ This outputs per-task and aggregated metrics (`answer_rate`, `accuracy`, `prompt
 
 ## Reproducibility Logs
 
-> **Important Note on Re-Reproduced Logs:** Because the original historical run logs were no longer archived on disk, the logs in [`repro_logs/`](repro_logs/README.md) are **re-reproduced logs (`Reproduced-Local`)** freshly generated with this released codebase on 5 local open-weights Qwen3 models across 8 core benchmark tasks (6 synthetic tasks + `number-string` + `number-list`; 96 runs / 19,200 samples; 8× NVIDIA H20, `vllm 0.19.0`, `temperature=0.6`, `seed=42`). Due to inference-engine/environment differences, stochastic decoding, and the 8-task log subset (excluding `stock`/`weather` whose original table-serialization script was not archived), **individual numerical values differ from the 10-task averages reported in the paper**, while all core findings—ranking (`CoT/ICL < Vanilla << SepSeq`), model-scale inflection (`4B` → `14B`), response-length reduction, and separator attention sink behavior—are consistently reproduced.
+> **Note:** The logs in [`repro_logs/`](repro_logs/README.md) are **re-reproduced logs** generated with this released codebase across 8 core benchmark tasks (6 synthetic tasks + `number-string` + `number-list`; 96 runs / 19,200 samples) on 5 open-weights Qwen3 models (8× NVIDIA H20, `vllm 0.19.0`, `temperature=0.6`, `seed=42`). Due to inference-engine differences, stochastic decoding, and the 8-task evaluation subset, **exact numerical values differ from the 10-task averages reported in the paper**, while all main trends—method ranking (`CoT/ICL < Vanilla << SepSeq`), model-scale inflection (`4B` → `14B`), response-length reduction, and separator attention concentration—are consistently reproduced.
 
 ### Summary of Reproduced Results (`Qwen3-8B`, 8 tasks / 1,600 samples per method)
 
@@ -86,3 +86,4 @@ This outputs per-task and aggregated metrics (`answer_rate`, `accuracy`, `prompt
 - `prompt.py`: System, CoT, and one-shot prompt templates
 - `utils.py`: Sequence formatting, segmentation, and file utilities
 - `repro_logs/`: Sanitized re-reproduced logs, summary CSV/JSON, attention verification, and SHA256 checksums
+- `LICENSE`: MIT License
